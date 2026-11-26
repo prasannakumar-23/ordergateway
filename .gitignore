@@ -1,0 +1,8 @@
+gateway_server
+fix_client
+gateway_trace
+tests_bin
+fuzz_bin
+tests_asan
+tests_tsan
+fuzz_asan
